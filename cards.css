@@ -1,6 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Comfortaa:wght@700&family=Nunito:wght@400;600;800&display=swap');
 
-.sv-container .sv-results  p {text-indent:0 !important;}
+.sv-results .work p {text-indent: 0 !important;}
 
 .sv-results {
   --violet: #5b2a86; --deep: #2e1248; --red: #c8102e;
