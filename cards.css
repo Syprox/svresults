@@ -4,7 +4,8 @@
 
 .sv-results {
   --violet: #5b2a86; --deep: #2e1248; --red: #c8102e;
-  display: grid; grid-template-columns: repeat(auto-fit, min(320px, 100%));
+  display: flex;
+  flex-wrap: wrap;
   justify-content: center;
   gap: 36px 26px;
   padding: 24px 12px;
@@ -14,6 +15,7 @@
 
 /* Базова картка: диплом учасника */
 .sv-results .work {
+  flex: 1 0 340px;
   --accent: var(--violet); --tint: #f6f1fb;
   position: relative; display: flex; flex-direction: column;
   width: auto; margin: 0; padding: 14px;
