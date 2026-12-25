@@ -97,7 +97,7 @@
 .sv-results .documents { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: 12px 0 8px; }
 .sv-results .documents > div { display: flex; align-items: center; gap: 5px; padding: 4px 6px 4px 12px;
   border-radius: 30px; background: #efe7f7; font-size: 13px; font-weight: 800; }
-.sv-results .documents a { display: grid; place-content: center; width: 32px; height: 32px; border-radius: 50%;
+.sv-results .documents a { margin: 0; padding: 0;  display: grid; place-content: center; width: 32px; height: 32px; border-radius: 50%;
   background: var(--violet); transition: transform .2s, background .2s; }
 .sv-results .documents a:hover, .sv-results .documents a:focus-visible { background: var(--red); transform: scale(1.15) rotate(-8deg); }
 .sv-results .view_icon, .sv-results .download_icon { display: block; width: 18px; height: 18px; margin: 0; padding: 0;
