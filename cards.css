@@ -4,8 +4,11 @@
 
 .sv-results {
   --violet: #5b2a86; --deep: #2e1248; --red: #c8102e;
-  display: grid; grid-template-columns: repeat(auto-fill, minmax(min(320px, 100%), 1fr));
-  gap: 36px 26px; padding: 24px 12px; font-family: Nunito, sans-serif;
+  display: grid; grid-template-columns: repeat(auto-fit, min(320px, 100%));
+  justify-content: center;
+  gap: 36px 26px;
+  padding: 24px 12px;
+  font-family: Nunito, sans-serif;
 }
 .sv-results *, .sv-results *::before, .sv-results *::after { box-sizing: border-box; }
 
